@@ -38,7 +38,7 @@ real investors weigh heavily but most models ignore.
 - Handles unseen input categories gracefully (e.g. new geographic regions)
 
 ## How to Run
-Open the notebook directly in Google Colab — no local setup required:
+Open the notebook directly in Google Colab:
 [Open in Google Colab](https://colab.research.google.com/drive/1eDZsPJLZi2mmb9srq6Jg34QCh4KfIqV9)
 
 ## What I'd Improve Next
